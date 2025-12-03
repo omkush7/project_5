@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechMind – Educational Technology Blog</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7fb;
+    }
+
+    header {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav {
+        background: #444;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: #eee;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ffd700;
+        text-decoration: underline;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    section {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        margin-top: 0;
+        color: #222;
+    }
+
+    /* Articles List */
+    .post {
+        border-bottom: 1px solid #ddd;
+        padding: 12px 0;
+    }
+
+    .post:last-child {
+        border-bottom: none;
+    }
+
+    .title {
+        font-size: 19px;
+        font-weight: bold;
+    }
+
+    .tags {
+        color: #333;
+        font-size: 13px;
+        margin-top: 3px;
+    }
+
+    .tag {
+        background: #ffd700;
+        padding: 2px 6px;
+        border-radius: 4px;
+        margin-right: 4px;
+        font-weight: bold;
+    }
+
+    /* Categories */
+    ul {
+        list-style: square;
+        padding-left: 20px;
+    }
+
+    /* Comment Box */
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 4px;
+        border: 1px solid #aaa;
+        box-sizing: border-box;
+    }
+
+    form button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #222;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    form button:hover {
+        background: #ffd700;
+        color: black;
+    }
+
+    footer {
+        background: #222;
+        color: #eee;
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>TechMind Blog</h1>
+    <p>Learn Technology in Simple Words 💡💻</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#articles">Articles</a>
+    <a href="#categories">Categories</a>
+    <a href="#comment">Comments</a>
+</nav>
+
+<main>
+
+<!-- ARTICLES SECTION -->
+<section id="articles">
+    <h2>📰 Latest Articles</h2>
+
+    <div class="post">
+        <p class="title">What is Artificial Intelligence?</p>
+        <p>AI refers to machines capable of performing tasks that normally require human intelligence such as learning, decision-making, and problem solving.</p>
+        <p class="tags">
+            <span class="tag">AI</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Future Tech</span>
+        </p>
+    </div>
+
+    <div class="post">
+        <p class="title">Cybersecurity Tips for Beginners</p>
+        <p>Use strong passwords, do not click unknown links, and install antivirus software. Stay safe online!</p>
+        <p class="tags">
+            <span class="tag">Cybersecurity</span>
+            <span class="tag">Internet Safety</span>
+        </p>
+    </div>
+
+    <div class="post">
+        <p class="title">Why Learn Python?</p>
+        <p>Python is a beginner-friendly programming language used in AI, data science, web development, and more.</p>
+        <p class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Programming</span>
+        </p>
+    </div>
+
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section id="categories">
+    <h2>📂 Categories</h2>
+
+    <ul>
+        <li>Artificial Intelligence</li>
+        <li>Programming Languages</li>
+        <li>Cybersecurity</li>
+        <li>Web Development</li>
+        <li>Tech Gadgets</li>
+    </ul>
+</section>
+
+<!-- COMMENT SYSTEM -->
+<section id="comment">
+    <h2>💬 Leave a Comment</h2>
+    <p>Share your thoughts about our blog.</p>
+
+    <!-- Demo Comment Form (Does not store data) -->
+    <form>
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Your Comment</label>
+        <textarea rows="3" placeholder="Write your comment..." required></textarea>
+
+        <button type="submit">Post Comment</button>
+    </form>
+
+    <p style="font-size: 12px; color: #555;">*This commenting system is for project demo only.</p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 TechMind Blog | Student Project | Learn & Grow 💻
+</footer>
+
+</body>
+</html>
